@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Store — Home</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Your Store</a>
+      <nav class="nav">
+        <a href="products.html">Products</a>
+        <a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Discover quality products — fast &amp; easy.</h1>
+          <p>Static demo store built with HTML, CSS &amp; JS. Replace products and images easily.</p>
+          <a href="products.html" class="btn">Shop Now</a>
+        </div>
+        <img src="assets/img/placeholder-1.svg" alt="Hero image" class="hero-image">
+      </div>
+    </section>
+
+    <section class="container categories">
+      <h2>Shop by category</h2>
+      <div class="grid categories-grid" id="categories-list">
+        <!-- categories inserted by JS -->
+      </div>
+    </section>
+
+    <section class="container featured">
+      <h2>Featured products</h2>
+      <div class="grid products-grid" id="featured-products">
+        <!-- featured products injected by JS -->
+      </div>
+      <div class="center"><a href="products.html" class="btn">See all products</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Store — Your Store — demo static store. | Contact: 8167524192 | yourstore@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
